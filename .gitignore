@@ -1,5 +1,11 @@
-hpp.db
-hpp.db-*
+# DATA USAHA DAN AKUN: jangan pernah masuk git
+data/
+*.db
+*.db-*
+*.sqlite*
+# cadangan dan sampah
 *.backup*.html
+*.zip
 __pycache__/
 *.pyc
+.env
