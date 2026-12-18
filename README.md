@@ -30,7 +30,7 @@ scp /opt/malviz-hpp/data/hpp.db USER@IP_BARU:/tmp/hpp.db
 mkdir -p /opt/malviz-hpp/data && mv /tmp/hpp.db /opt/malviz-hpp/data/hpp.db
 ```
 
-Lalu jalankan installer (port default 8090, ubah dengan `HPP_PORT=8080 sudo -E bash install.sh`):
+Lalu jalankan installer (port default 8080, ubah dengan `HPP_PORT=8090 sudo -E bash install.sh`):
 
 ```bash
 cd /opt/malviz-hpp && sudo bash install.sh

@@ -5,7 +5,7 @@ set -euo pipefail
 [ "$(id -u)" = 0 ] || { echo "Jalankan dengan: sudo bash install.sh"; exit 1; }
 APP="$(cd "$(dirname "$0")" && pwd)"
 RUN="${SUDO_USER:-root}"
-PORT="${HPP_PORT:-8090}"
+PORT="${HPP_PORT:-8080}"
 [ -f "$APP/server.py" ] && [ -f "$APP/web/index.html" ] && [ -f "$APP/web/login.html" ] || { echo "server.py atau folder web/ tidak lengkap di $APP"; exit 1; }
 
 command -v python3 >/dev/null && command -v git >/dev/null || { apt-get update -y && apt-get install -y python3 git; }
